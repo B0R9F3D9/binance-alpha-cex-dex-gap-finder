@@ -163,11 +163,10 @@ class WebSocketManager {
 
 		try {
 			await discordNotifier.sendPrintAlert(
-				cexPair.symbol,
+				cexPair,
 				gap,
 				cexPrice,
 				dexPrice,
-				cexPair.tradeDecimal,
 				volume,
 			);
 		} catch (error) {
