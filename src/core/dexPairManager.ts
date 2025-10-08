@@ -2,7 +2,7 @@ import type { DexPair } from '@/types/dex';
 import type { Token } from '@/types/tokens';
 import { getDexPairs } from '@/utils/dex';
 
-const DEX_REFETCH_INTERVAL = 5 * 1000;
+const DEX_REFETCH_INTERVAL = 1 * 1000;
 
 export class DexPairManager {
 	private dexPairs: DexPair[] = [];
