@@ -20,6 +20,4 @@ COPY --from=build /app/src ./src
 COPY --from=build /app/package.json .
 COPY --from=build /app/tsconfig.json .
 
-ENV NODE_ENV=production
-
 CMD ["bun", "run", "start"]
